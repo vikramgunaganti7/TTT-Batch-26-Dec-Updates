@@ -1,0 +1,10 @@
+Hii sir,
+Good evening,
+
+*Today's learning update*
+
+-Explored in-depth understanding of Git hub and its features, and created repository for the daily updates of our team to track the learning updates daily from repository too
+-Cloned the remote repository to local and implemented changes on it and push back to the remote repository successful with *git commit* 
+And understand about the staging, new pull request and push request too
+-Deep dive into the *AWS Glue* 
+Scheme evolution with crawler, custom python & SQL scripts, data partitioning

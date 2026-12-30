@@ -1,0 +1,11 @@
+Hi sir,
+Good evening,
+
+Today's learning update 
+
+
+Explored the operations like arithmetic,comparison,logical
+Logical: AND,OR NOT,IN , BETWEEN AND LIKE 
+Learned order by, limit, offset clauses
+Aggregation like average, minimum, maximum ,count and sum
+Group by and having

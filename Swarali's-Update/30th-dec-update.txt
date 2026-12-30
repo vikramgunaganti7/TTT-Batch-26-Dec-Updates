@@ -1,0 +1,10 @@
+Hii sir,
+Good evening,
+
+*Today's learning update*
+
+-Explored the operations like IN, NOT, AND, OR, Between and with few examples 
+-Performed order by clause 
+Understand about pagination and its uses in real life 
+-Limit and offset clause 
+Distinct, Aggregations, Alias practiced with some examples

@@ -4,5 +4,10 @@ Create the Git repo for the Batch
 =======
 Today's Learing Update
 Create the Git repo for the Batch 
+<<<<<<< HEAD
 >>>>>>> f77857a (Update on 29th Dec)
 and Staged the changes on it 
+=======
+and Staged the changes on it 
+
+>>>>>>> 004820f (30th December Updates of Vikram, Swarali & Yochani)

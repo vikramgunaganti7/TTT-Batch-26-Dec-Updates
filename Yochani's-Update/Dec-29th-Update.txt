@@ -1,0 +1,15 @@
+Hi sir,
+Good evening,
+
+
+Today's Learning Update -
+
+* Practiced creating tables in SQL using the Create Table command.
+
+* Learned how to delete an existing table using the Drop Table command.
+
+* Understood the difference between creating, renaming, and deleting tables in SQL.
+
+* Practiced writing and understanding different SQL commands.
+
+* Practiced SQL command syntax to improve my knowledge and practical skills.
